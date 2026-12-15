@@ -1,5 +1,5 @@
 # 2024-python-2-card-trainer
-Originally an old project from 2024, cleaned up in 2026 for the upload. Intermediate iterations are included in the "old versions" folder. Images of the Properties windows for the .py file and a few past iterations were added under archive-time-notes. The past iterations themselves are stored under "old versions". These old versions may have different key bindings from the final iteration shown in this repository.
+Originally an old project from 2024, cleaned up a bit in 2026 to upload to this repository. A few prior iterations of this project are included in the "old versions" folder. Images of the Properties windows for the .py file and a few past iterations were added under archive-time-notes. The past iterations themselves are stored under "old versions". These old versions may have different key bindings from the final iteration shown in this repository.
 
 # Installation Instructions
 
@@ -27,7 +27,7 @@ More specific details on controls will be provided in the next section.
 
 # Controls for Each Stage
 
-All banners will enter their respective stages after you press Space.
+When a banner is displayed, you can enter the stage described on it by pressing Space.
 
 All three stages share the same navigation controls:
 - Left/Right arrow to go to the previous/next card pair. Backspace will also go to the previous card pair.
@@ -49,11 +49,13 @@ Input keybindings for Recall mode (The ideas for these keybinds were borrowed fr
 
 Note: When changing settings in this file, avoid changing the line positions because the program will look for a specific line number to pull the settings out of it.
 
-The card list length in pairs can be used to change the number of cards you see in each attempt. This will affect how long it takes for the decks to be randomized before the Preview Stage's banner shows up.
+The card list length in pairs can be used to change the number of cards you will be given in each attempt. This will affect how long it takes for the decks to be randomized before the Preview Stage's banner shows up.
 
-By default, the program will take into account which pairs you have not yet recalled correctly and will show them to you more often. To change this behavior, change the number under the "Percentage to take from first" line to 100 so it will look at the entire list. (Setting it to 0 will take the minimum and is more likely to lead to you seeing each unique card pair, or rather recalling each pair correctly, a relatively uniform number of times)
+By default, the program will take into account which pairs you have not yet recalled correctly and will show them to you more often. To change this behavior, change the number under the "Percentage to take from first" line to 100 so it will pull pairs from the entire list regardless of what the save file says. (Setting it to 0 will take the minimum and is more likely to lead to you seeing each unique card pair, or rather recalling each pair correctly, a relatively uniform number of times)
+- Note: even with it set to 100, the program will continue to keep track of the pairs you recall correctly in its save file.
 
 The "Save file location" setting should generally be left alone unless there is a program in a different folder that will generate the save file. (the save file is used to tell the program which card pairs to select from, which can be useful for people with incomplete 2-card mnemonic systems.)
+- You can reset the save file by downloading it from this repository and replacing it.
 
 # Note about card randomization
 
