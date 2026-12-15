@@ -3,11 +3,11 @@ Originally an old project from 2024, cleaned up in 2026 for the upload. Intermed
 
 # Installation Instructions
 
-Dependencies (modules you will need before running the program)
+Dependencies (Python modules you will need before running the program)
 - Pandas, which comes with numpy
 - pillow (for the PIL module)
 
-After that, run the Python file using any method you prefer. Having a place to view outputs from print statements, such as a terminal, is useful for seeing your memorization times, but is not required.
+After that, run the Python file using any method involving a Python interpreter that you prefer. Having a place to view outputs from print statements, such as a terminal, is useful for seeing your memorization times, but is not required.
 
 # General Instructions
 
@@ -18,8 +18,8 @@ There are 3 stages: Preview Stage, Recall Stage, and Review Stage. They are pret
 
 Here is an example of what will happen during a standard gameplay loop:
 - You will start with a banner for the Preview Stage. Press Space when you are ready to start.
-- When you are finished previewing the cards, press Enter to bring up the Recall stage's banner, which you can start when ready using Space.
-- After the Recall stage is finished, press Enter to bring up the Review stage's banner.
+- When you are finished previewing the cards, press Enter to bring up the Recall stage's banner. It will also print out your memorization time using a print statement, which you can view if it is running through IDLE, a terminal, etc. that can display them.
+- You can start the Recall stage when you are ready using Space. After the Recall stage is finished, press Enter to bring up the Review stage's banner.
 - After you bring up the Review Stage itself with Space, you can press Enter when you are done reviewing your attempt to go back to the Preview stage's banner.
 - [You can then start another run. It will restart from the first step.]
 
@@ -37,9 +37,9 @@ All three stages share the same navigation controls:
 Recall mode has some unique navigation properties:
  - Input keybindings will put their suits/ranks into the currently selected card in the active pair. (which is the one that is currently displayed with a green bar below it)
  - "[" and "]" are used to select the left/right card in the pair as the active card.
- - Spacebar can be used to advance to the next card in the sequence, for convenience. (this allows better flow when inputting multiple cards in a row)
+ - Space can be used to advance to the next card in the sequence, for convenience. (this allows better flow when inputting multiple cards in a row)
 
-Input keybindings for Recall mode (these were borrowed from a solver website for some flavor of Solitaire, where cards are represented as AH, TD, 9C, 6D, etc.):
+Input keybindings for Recall mode (The ideas for these keybinds were borrowed from one or more solver websites for various types of Solitaire, where cards are represented as AH, TD, 9C, 6D, etc. when typing them in. These keybindings seem standard across multiple websites, so learning them here may transfer over to them.):
 - Numbers 2 to 9 will input their corresponding numbers.
 - 10 is input with the T key.
 - A, J, Q, K are input with the A, J, Q, and K keys.
@@ -47,7 +47,7 @@ Input keybindings for Recall mode (these were borrowed from a solver website for
 
 # Settings (done through settings.txt)
 
-Note: When changing settings in this file, avoid changing the line positions because the program will look for a specific line to pull the settings out of it.
+Note: When changing settings in this file, avoid changing the line positions because the program will look for a specific line number to pull the settings out of it.
 
 The card list length in pairs can be used to change the number of cards you see in each attempt. This will affect how long it takes for the decks to be randomized before the Preview Stage's banner shows up.
 
