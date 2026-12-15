@@ -1,0 +1,14 @@
+Card list length in card pairs (integer, minimum 2, for displays to work properly, maximum is 999 decks, or 25,974 cards)
+26
+
+***from testing, around 2,097,152 decks of cards per gigabyte of RAM (times 26 is 54,525,952 card pairs)
+
+Percentile to take from first (integer, 0 to 100). 100 for everything, 0 for only pairs that have been answered correctly the least frequently so far. Subsequent pairs will be pulled from the remaining pool, if applicable.
+0
+
+---
+
+	[File paths]
+
+Save file location
+save data\2-card trainer save file.csv
