@@ -39,7 +39,7 @@ Recall mode has some unique navigation properties:
  - "[" and "]" are used to select the left/right card in the pair as the active card.
  - Spacebar can be used to advance to the next card in the sequence, for convenience. (this allows better flow when inputting multiple cards in a row)
 
-Input keybindings for Recall mode:
+Input keybindings for Recall mode (these were borrowed from a solver website for some flavor of Solitaire, where cards are represented as AH, TD, 9C, 6D, etc.):
 - Numbers 2 to 9 will input their corresponding numbers.
 - 10 is input with the T key.
 - A, J, Q, K are input with the A, J, Q, and K keys.
