@@ -45,6 +45,20 @@ Input keybindings for Recall mode:
 - A, J, Q, K are input with the A, J, Q, and K keys.
 - Suits are input with the S, H, C, and D keys, for Spades, Hearts, Clubs, and Diamonds.
 
+# Settings (done through settings.txt)
+
+Note: When changing settings in this file, avoid changing the line positions because the program will look for a specific line to pull the settings out of it.
+
+The card list length in pairs can be used to change the number of cards you see in each attempt. This will affect how long it takes for the decks to be randomized before the Preview Stage's banner shows up.
+
+By default, the program will take into account which pairs you have not yet recalled correctly and will show them to you more often. To change this behavior, change the number under the "Percentage to take from first" line to 100 so it will look at the entire list. (setting it to 0 will take the minimum and is more likely to lead to a relatively uniform number of times.
+
+The "Save file location" setting should generally be left alone unless there is a program in a different folder that will generate the save file. (the save file is used to tell the program which card pairs to select from, which can be useful for people with incomplete 2-card mnemonic systems.)
+
+# Note about card randomization
+
+This program randomizes cards using the pairs themselves rather than individual cards. It is highly unlikely for two identical pairs to appear in the same deck, but two identical cards may show up within that deck. This may not be as big of an issue with 2-card mnemonic systems but cause more repeats for 1-card systems.
+
 # Card image credits
 
 Credit to Byron Knoll for creating the card images used in this project.
