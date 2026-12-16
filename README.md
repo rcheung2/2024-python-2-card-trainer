@@ -63,6 +63,10 @@ The "Save file location" setting should generally be left alone unless there is 
 
 This program randomizes cards using the pairs themselves rather than individual cards. It is highly unlikely for two identical pairs to appear in the same deck, but two identical cards may show up within that deck. This may not be as big of an issue with 2-card mnemonic systems but cause more repeats for 1-card systems.
 
+# Other Notes
+
+This was an archived project from my Desktop folder, and images of Properties windows were added for historical accuracy for timestamps under archive-time-notes.
+
 # Card image credits
 
 Credit to Byron Knoll for creating the card images used in this project.
