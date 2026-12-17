@@ -1,5 +1,5 @@
 # 2024-python-2-card-trainer
-Originally an old project from 2024, cleaned up a bit in 2026 to upload to this repository. A few prior iterations of this project are included in the "old versions" folder. Images of the Properties windows for the .py file and a few past iterations were added under archive-time-notes. The past iterations themselves are stored under "old versions". These old versions may have different key bindings from the final iteration shown in this repository.
+Originally an old project from September 2024, which was updated a few times over the years, and cleaned up a bit in 2026 to upload to this repository. A few prior iterations of this project are included in the "old versions" folder. Images of the Properties windows for the .py file and a few past iterations were added under archive-time-notes. The past iterations themselves are stored under "old versions". These old versions may have different key bindings from the final iteration shown in this repository.
 
 Screenshots of the program itself are included under "app-screenshots".
 
